@@ -118,7 +118,7 @@ nav.list[1] = [{
     { text: "菜鸟工具", desc: "运行代码", link: "https://c.runoob.com/" },
     { text: "在线PS", desc: "稿定设计", link: "https://ps.gaoding.com/" },
     { text: "帮小忙", desc: "QQ浏览器", link: "https://tool.browser.qq.com/" },
-    { text: "IT Tools", desc: "程序员工具", link: "https://it-tools.tech/" },
+    { text: "IT Tools", desc: "程序员工具", link: "https://sharevb-it-tools.vercel.app/" },
     { text: "MikuTools", desc: "小工具集合", link: "https://tools.miku.ac/" },
     { text: "测网速", desc: "中科大测速", link: "https://test.ustc.edu.cn/" },
     { text: "USTC反代", desc: "教育网出口测试", link: "http://revproxy.ustc.edu.cn:8000/" },
