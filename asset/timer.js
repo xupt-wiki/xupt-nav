@@ -1,6 +1,6 @@
 // ExamClockCore from https://github.com/L33Z22L11/ExamClock
 
-let timer = {
+const timer = {
   ele: document.getElementById("timer").children,
   start: new Date(0), end: new Date(0), now: new Date(),
   list: function ($) {

@@ -37,10 +37,10 @@
     }
 }
 
-@media(min-width: 960px) {
+@media(min-width: 60em) {
     :root {
         width: 85vw;
-        font-size: 18px;
+        font-size: 1.125em;
     }
 }
 
@@ -141,16 +141,12 @@ footer {
     line-height: 1.5em;
 }
 
-.bicol {
+.col-auto {
     column-gap: 1rem;
-    column-count: 2;
+    column-width: 20em;
 }
 
-@media(max-width: 720px) {
-    .bicol {
-        column-count: 1;
-    }
-
+@media(max-width: 45em) {
     nav.between,
     footer.between {
         flex-direction: column;
@@ -164,8 +160,7 @@ footer {
     border: 1px solid var(--line);
     border-radius: 1rem;
     background: var(--bg2);
-    height: 100%;
-    overflow: auto;
+    break-inside: avoid;
 }
 
 .card:hover {

@@ -1,4 +1,4 @@
-let nav = {
+const nav = {
   name: "CO导航",
   description: "",
   list: [],

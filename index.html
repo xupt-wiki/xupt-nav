@@ -15,7 +15,7 @@
     onload="this.media='all'">
   <link rel="stylesheet" href="https://lib.baomitu.com/font-awesome/7.0.0/css/all.min.css" media="print"
     onload="this.media='all'">
-  <link rel="stylesheet" href="./asset/index.css?d=250913">
+  <link rel="stylesheet" href="./asset/index.css?d=260321">
   <base target="_blank">
   <script type="text/javascript">
     (function (c, l, a, r, i, t, y) {
@@ -37,7 +37,7 @@
       <p></p>
       <div class="progress"></div>
     </div>
-    <script src="./asset/timer.js?d=260120"></script>
+    <script src="./asset/timer.js?d=260321"></script>
   </nav>
 
   <nav class="dim list">
@@ -56,7 +56,7 @@
     </div>
   </nav>
 
-  <div class="bicol navlist">
+  <div class="col-auto navlist">
     <!-- navlist.list[0] -->
     <font color="red" size="6">浏览器版本过低</font><br>
     <font color="orange" size="4">建议使用 Chrome / Edge / Firefox / 360极速浏览器X 访问。</font>
@@ -64,15 +64,15 @@
   <nav>
     <h3><i class="fa-solid fa-grip"></i> 发现更多</h3>
   </nav>
-  <div class="bicol navlist">
+  <div class="col-auto navlist">
     <!-- navlist.list[1] -->
   </div>
-  <script src="./asset/nav.js?d=260120"></script>
+  <script src="./asset/nav.js?d=260321"></script>
 
   <!-- dialog -->
-  <link rel="stylesheet" href="./asset/dialog.css?d=241025">
+  <link rel="stylesheet" href="./asset/dialog.css?d=260321">
   <div id="dialog" class="hidden">
-    <div class="bgWrapper" onclick="dialog.close()"></div>
+    <div class="bg-mask" onclick="dialog.close()"></div>
     <div class="card">
       <div class="between">
         <h4 id="dialogTitle"></h4>
@@ -82,28 +82,27 @@
     </div>
   </div>
   <script src="https://lib.baomitu.com/qrcodejs/1.0.0/qrcode.min.js" async></script>
-  <script src="./asset/dialog.js?d=260120"></script>
+  <script src="./asset/dialog.js?d=260321"></script>
 
   <footer class="between">
     <div>
       <p><i class="fa-regular fa-copyright"></i>
-        2025 纸鹿
+        2026 纸鹿
         <mark>GPL-3.0 许可证</mark>
       </p>
       <p>
         <i class="fa-solid fa-rotate"></i> 上次更新:
         <span id="lastCommit">(获取中)</span>
       </p>
-      <script src="./asset/commit.js?d=241113" onload="
+      <script src="./asset/commit.js?d=260321" onload="
           getLastCommit(document.getElementById('lastCommit'), 'xupt-wiki/xupt-nav')"></script>
-      <p><a href="https://beian.miit.gov.cn/" target="_blank">
-          <i class="fa-solid fa-address-card"></i>
-          陕ICP备2025072742号-1</a></p>
+      <p><i class="fa-brands fa-square-js"></i>
+        使用 VanillaJS 构建</p>
     </div>
     <div>
       <p>联系<b>QQ:2399052066</b>或<b>同名QQ邮箱</b>可<strong>添加链接</strong>。</p>
       <p><strong>公益服务不盈利</strong>，如果可以请推荐给同学，希望能帮助到更多校友。</p>
-      <p>本网站托管于EdgeOne Pages，通过Clarity访问统计。</p>
+      <p>本网站托管于Cloudflare Pages，通过Clarity访问统计。</p>
     </div>
   </footer>
 
