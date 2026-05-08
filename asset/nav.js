@@ -19,7 +19,7 @@ nav.list[0] = [{
   ]
 }, {
   name: "西邮生活", icon: "fa-solid fa-school", item: [
-    { text: "教务系统", desc: "“校务行”查分更快", icon: "fa-regular fa-calendar-days", link: "http://www.zfjw.xupt.edu.cn/jwglxt" },
+    { text: "教务系统", desc: "“校务行”查分更快", icon: "fa-regular fa-calendar-days", link: "https://zfjw.xupt.edu.cn/sso/xiyoulogin" },
     { text: "奖学金/退费", desc: "支付宝扫码领取", icon: "fa-solid fa-wallet", js: "dialog.showMsg('西邮财务处')" },
     { text: "缴费大厅", desc: "电费充值", icon: "fa-solid fa-sack-dollar", js: "dialog.showMsg(this.textContent)" },
     { text: "i西邮", desc: "网页版登录", icon: "fa-solid fa-location-dot", js: "dialog.showMsg(this.textContent)" },
@@ -28,6 +28,7 @@ nav.list[0] = [{
     { text: "取快递", desc: "淘宝身份码", icon: "iconfont icon-taobao", js: "dialog.showMsg(this.textContent)" },
     { text: "一网通办", desc: "新版个人中心", icon: "fa-solid fa-street-view", link: "https://i.xupt.edu.cn/" },
     { text: "知网", desc: "校内认证", icon: "iconfont icon-zhiwang", link: "https://fsso.cnki.net/Shibboleth.sso/Login?entityID=https://idp.xupt.edu.cn/idp/shibboleth&target=https://fsso.cnki.net/secure/default.aspx" },
+    { text: "毕业设计", desc: "论文管理系统", icon: "fa-solid fa-building-lock", link: "https://co2.cnki.net/Main.html?dp=xiyou" },
     { text: "内网资源", desc: "WebVPN聚合平台", icon: "fa-solid fa-building-lock", link: "https://sec.xupt.edu.cn/" },
     { text: "CARSI", desc: "跨校资源认证", icon: "iconfont icon-carsi", link: "https://idp.xupt.edu.cn/idp/" },
     { text: "电子教材", desc: "西邮图书馆", icon: "fa-solid fa-book", link: "https://xyoujc.mh.chaoxing.com/engine2/general-rest/4072742/proxy-more-url?wfwfid=22861" },
@@ -152,6 +153,8 @@ nav.list[1] = [{
     { text: "智邮普创", link: "https://zypc.xupt.edu.cn/" },
     // { text: "半岛的小屋", link: "https://www.bandao.ltd/" },
     // { text: "plus studio", link: "https://studyinglover.com/" },
+    { text: "科成星球", desc: "Fork下游", link: "https://www.cduestc.fun/" },
+    { text: "成中医导航", desc: "Fork下游", link: "https://nav.henry.city/" },
   ]
 },]
 
